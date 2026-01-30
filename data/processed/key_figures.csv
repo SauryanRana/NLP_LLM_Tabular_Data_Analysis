@@ -1,0 +1,12 @@
+metric,2024,2023,change_abs,change_pct,unit
+Net sales,21156.0,20993.0,163.0,0.8,eur_million
+Operating result (EBIT),3645.0,3609.0,36.0,1.0,eur_million
+Operating result (EBIT) margin (% of net sales),17.2,17.2,,,percent
+EBITDA,5779.0,5489.0,290.0,5.3,eur_million
+EBITDA margin (% of net sales),27.3,26.1,,,percent
+EBITDA pre,6072.0,5879.0,193.0,3.3,eur_million
+EBITDA pre margin (% of net sales),28.7,28.0,,,percent
+Profit after tax,2786.0,2834.0,-48.0,-1.7,eur_million
+Earnings per share (in €),6.39,6.49,-0.1,-1.5,eur
+Earnings per share pre (€),8.63,8.49,0.14,1.6,eur
+Operating cash flow,4586.0,3784.0,802.0,21.2,eur_million

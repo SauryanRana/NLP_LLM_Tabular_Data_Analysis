@@ -1,0 +1,21 @@
+question,expected_answer,expected_table
+What was EBITDA pre in 2024?,6072,key_figures
+What was EBITDA in 2023?,5489,key_figures
+What was the EBITDA pre margin (% of net sales) in 2023?,28.0,key_figures
+How much did operating cash flow change from 2023 to 2024?,802,key_figures
+What was the percent change in profit after tax from 2023 to 2024?,-1.7,key_figures
+What was earnings per share pre (€) in 2024?,8.63,key_figures
+What was the percent change in net sales from 2023 to 2024?,0.8,key_figures
+What were net sales in 2024?,21156,income_statement
+What was cost of sales in 2024?,-8671,income_statement
+What was operating result (EBIT) in 2023?,3609,income_statement
+What were finance costs in 2024?,-309,income_statement
+What was income tax in 2024?,-751,income_statement
+What was profit after tax in 2023?,2834,income_statement
+What was diluted earnings per share in 2024?,6.39,income_statement
+What was goodwill in 2024?,19152,balance_sheet
+What were cash and cash equivalents in 2023?,1982,balance_sheet
+What were total assets in 2024?,51567,balance_sheet
+What were trade and other current receivables in 2024?,3947,balance_sheet
+What were deferred tax liabilities in 2023?,1130,balance_sheet
+What was equity attributable to Merck KGaA shareholders in 2023?,26680,balance_sheet

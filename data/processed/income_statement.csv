@@ -1,0 +1,21 @@
+metric,note,2024,2023,unit
+Net sales,9.0,21156.0,20993.0,eur_million
+Cost of sales,10.0,-8671.0,-8600.0,eur_million
+Gross profit,,12485.0,12392.0,eur_million
+Marketing and selling expenses,11.0,-4536.0,-4510.0,eur_million
+Administration expenses,,-1370.0,-1392.0,eur_million
+Research and development costs,12.0,-2279.0,-2445.0,eur_million
+Impairment losses and reversals of impairment losses on financial assets (net),42.0,-8.0,-51.0,eur_million
+Other operating income,13.0,269.0,445.0,eur_million
+Other operating expenses,14.0,-915.0,-830.0,eur_million
+Operating result (EBIT),,3645.0,3609.0,eur_million
+Finance income,40.0,200.0,197.0,eur_million
+Finance costs,40.0,-309.0,-322.0,eur_million
+Profit before income tax,,3536.0,3484.0,eur_million
+Income tax,15.0,-751.0,-650.0,eur_million
+Profit after tax,,2786.0,2834.0,eur_million
+thereof: attributable to Merck KGaA shareholders (net income),,2777.0,2824.0,eur_million
+thereof: attributable to non-controlling interests,34.0,9.0,10.0,eur_million
+Earnings per share (in €),17.0,,,eur
+Basic,,6.39,6.49,eur
+Diluted,,6.39,6.49,eur
