@@ -94,12 +94,6 @@ cd NLP_LLM_Tabular_Data_Analysis-main
 ### Install Dependencies
 
 ``` bash
-pip install -r requirements.txt
-```
-
-If no requirements file exists:
-
-``` bash
 pip install pandas numpy openai python-dotenv
 ```
 
@@ -115,16 +109,6 @@ Create a `.env` file:
 
 ``` bash
 python -m src.main
-```
-
-Or programmatically:
-
-``` python
-from src.qa_engine import QAEngine
-
-engine = QAEngine()
-answer = engine.ask("What was total revenue in 2024?")
-print(answer)
 ```
 
 ------------------------------------------------------------------------
